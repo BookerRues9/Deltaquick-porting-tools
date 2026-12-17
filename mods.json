@@ -1,7 +1,7 @@
 [
  {
     "id": "mod_01",
-    "nombre": "DeltaESP - ¡Parche en ESPAÑOL! (v3.4.3.4)",
+    "nombre": "DeltaESP - ¡Parche en ESPAÑOL!",
     "descripcion": "Capítulos 1-5 ¡YA DISPONIBLE!",
     "autor": "DeltaESP - El Tío Vyn",
     "imagen_url": "https://raw.githubusercontent.com/BookerRues9/Deltaquick-porting-tools/main/img/deltaesp.gif",
@@ -9,7 +9,7 @@
   },
  {
     "id": "mod_02",
-    "nombre": "Deltranslate Project - Multilanguage (v5.2.8)",
+    "nombre": "Deltranslate Project - Multilanguage",
     "descripcion": "Translate DELTARUNE to multiple languages",
     "autor": "Lazy Desman - Neprim - roberd82 - Dupstepdudeyt - snusxd - El Tío Vyn",
     "imagen_url": "https://raw.githubusercontent.com/BookerRues9/Deltaquick-porting-tools/main/img/deltranslate.gif",
@@ -17,7 +17,7 @@
   },
  {
     "id": "mod_03",
-    "nombre": "Deltarune Enhanced (v5.1.4)",
+    "nombre": "Deltarune Enhanced",
     "descripcion": "Enhance your Deltarune experience",
     "autor": "El Tío Vyn",
     "imagen_url": "https://raw.githubusercontent.com/BookerRues9/Deltaquick-porting-tools/main/img/enhanced.gif",
@@ -25,7 +25,7 @@
   },
  {
     "id": "mod_04",
-    "nombre": "Deltarune Boss Rush (v1.2.15)",
+    "nombre": "Deltarune Boss Rush",
     "descripcion": "Battle all of your strongest foes!",
     "autor": "dumbpro555 - El Tío Vyn",
     "imagen_url": "https://raw.githubusercontent.com/BookerRues9/Deltaquick-porting-tools/main/img/bossrush.gif",
